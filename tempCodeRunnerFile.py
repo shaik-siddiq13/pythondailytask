@@ -1,6 +1,12 @@
-name = input("Enter your name: ")
-age = input("Enter your age: ")
+def return_dictionary(func):
+    def wrapper():
+        result = func()
+        if isinstance(result,dict):
+            return result
+        return {"result":result}
+    return wrapper
+@return_dictionary
+def data():
+    return "Python"
 
-info =(name,age)
-
-print(info)
+print(data())

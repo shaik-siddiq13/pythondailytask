@@ -1,3 +1,986 @@
-# reverse a number
+# Reverse a number 
+num = int(input("Enter a number:"))
 
-import logging 
+reverse = 0
+
+while num > 0:
+    digit = num % 10 
+    reverse = reverse * 10 + digit 
+    num = num // 10 
+
+print("Reverse Number:",reverse)
+
+
+num = int(input("Enter a number:"))
+
+reverse = 0
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit
+    num = num // 10 
+print("Reversed Number:",reverse)
+
+num = int(input("Enter a number:"))
+
+reverse = 0
+
+while num > 0:
+    last_digit  = num % 10 
+    reverse = reverse * 10 + last_digit
+    num = num // 10 
+
+print("Reversed Number:",reverse) 
+
+num = int(input(("Enter a number:")))
+
+reverse = 0
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+print("Reversed Number:",reverse )
+
+num = int(input("Enter a number:"))
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+print("Reversed Number:",reverse)
+
+num = int(input("Enter a number:"))
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+
+print("Reversed Number:",reverse)
+
+
+num = int(input("Enter a number:"))
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+print("Reversed Number:",reverse)
+
+num = int(input("Enter a number:"))
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+
+print("Reversed Number:",reverse)
+
+# Palindrome 
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+reverse = 0 
+
+while num > 0:
+    digit = num % 10 
+    reverse = reverse * 10 + digit 
+    num = num // 10 
+
+if original == reverse:
+    print("Palindrome Number")
+else:
+    print("Not a palindrome Number")
+
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+reverse = 0 
+
+
+while num  > 0:
+    last_digit = num % 10
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+
+if original == reverse:
+    print("Palindrome Number")
+else:
+    print("Not a palindrome number")
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+if original == reverse:
+    print("Plalindrome Number")
+else:
+    print("Not a Palindrome number")
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+
+if original == reverse:
+    print("Palindrome Number")
+else:
+    print("Not a palindrome Number")
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+if original == reverse:
+    print("Palindrome Number")
+else:
+    print("not a palindrome number")
+
+# Reverse a number 
+
+num = int(input("Enter a number:"))
+
+reverse  = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+
+print("Reversed Number:",reverse)
+
+# Palindrome
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+if original == reverse:
+    print("Palindrome Number")
+else:
+    print("Not a palindrome number")
+
+# Armstrong Number
+num = int(input("Enter a number:"))
+
+original = num 
+
+digits = len(str(num))
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+if total == original:
+    print("Armstrong number")
+else:
+    print("Not an Armstrong number")
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+digits = len(str(num))
+
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+
+if total == original:
+    print("Armstrong Number")
+else:
+    print("Not an Armstrong number")
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+digits = len(str(num))
+
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+if original == total:
+    print("Armstrong Number")
+else:
+    print("Not an Armstrong Number")
+
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+digits = len(str(num))
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+if original == total:
+    print("Armstrong Number")
+else:
+    print("Not an Armstrong NUmber")
+
+num = int(input("Enter a number:"))
+
+original = num 
+
+total = 0 
+
+digits = len(str(num))
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+
+if original == total:
+    print("Armstrong NUmber")
+else:
+    print("Not an Armstrong Number")
+
+num = int(input("Enter a number:"))
+
+original = num 
+digits = len(str(num))
+
+total = 0 
+
+while num > 0:
+    digit = num % 10
+    total = total + digit ** digits 
+    num = num // 10 
+
+if original == total :
+    print("Armstrong NUmber")
+else:
+    print("Not an Armstrong Number")
+
+num = int(input("Enter a number:"))
+original = num 
+digits = len(str(num))
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+
+if original == total:
+    print("Armstrong Number")
+else:
+    print("NOt a Armstrong Number")
+
+# Reverse 
+num = int(input("Enter a number:"))
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit
+    num = num // 10
+
+print("Reversed NUmber:",reverse)
+
+# palinderome 
+
+num = int(input("Enter a number:"))
+original = num 
+
+reverse = 0 
+
+while num > 0:
+    last_digit = num % 10 
+    reverse = reverse * 10 + last_digit 
+    num = num // 10 
+if original == reverse:
+    print("palindrome NUmber")
+else:
+    print("Not a palindrome number")
+
+# Armstrong 
+num = int(input("Enter a number:"))
+
+original = num 
+
+digits = len(str(num))
+
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit ** digits 
+    num = num // 10 
+if original == total:
+    print("Armstrong NUmber")
+else:
+    print("Not an Armstrong Number")
+
+# Prime number  - Method 1 
+
+num = int(input("Enter a number:"))
+
+if num <= 1:
+    print("Not Prime")
+else:
+    prime = True 
+
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:
+            prime = False 
+            break 
+    if prime:
+        print("Prime Number")
+    else:
+        print("Not a Prime Number")
+
+# Method 2 
+num = int(input("Enter a number:"))
+
+if num <= 1:
+    print("Not a Prime Number")
+else:
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False
+            break
+    if prime:
+        print("prime Number")
+    else:
+        print("Not a Prime Number")
+
+
+# Prime Number - Method 3 
+num = int(input("Enter a number:"))
+
+count = 0 
+
+for i in range(1,num + 1):
+    if num % i == 0:
+        count += 1 
+if count == 2:
+    print("Prime Number")
+else:
+    print("Not a Prime Number")
+#########################################
+num = int(input("Enter a number:"))
+
+if num <= 1:
+    print("Not a Prime Number")
+else:
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False
+            break
+    if prime:
+        print("prime Number")
+    else:
+        print("Not a Prime Number")
+
+num = int(input("Enter a number:"))
+
+if num <= 1:
+    print("Not a prime number")
+else:
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False
+            break 
+
+    if prime:
+        print("Prime NUmber")
+    else:
+        print("Not a Prime number")
+
+
+num = int(input("Enter a number"))
+
+if num <= 1:
+    print("Not a prime Number")
+else:
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False
+            break 
+    if prime:
+        print("Prime Number")
+    else:
+        print("Not a Prime")
+
+num = int(input("Enter a number"))
+
+if num <= 1:
+    print("Not a Prime Number")
+else:
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False 
+            break 
+    if prime:
+        print("Prime Number")
+    else:
+        print("Not a Prime Number")
+
+num = int(input("Enter a number"))
+if num <= 1:
+    print("Not a prime Number")
+else:
+    prime = True
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False 
+            break 
+    if prime:
+        print("Prime Number")
+    else:
+        print("Not a prime number")
+
+num = int(input("Enter a number:"))
+
+if num <= 1:
+    print("Not a prime Number")
+else:
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False 
+            break 
+    if prime:
+        print("Prime Number")
+    else:
+        print("Not a Prime number")
+
+# 5. Print Prime Numbers Between Two Numbers
+
+start = int(input("Enter starting number:"))
+end = int(input("Enter ending number:"))
+
+for num in range(start, end + 1):
+
+    if num <= 1:
+        continue
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False
+            break 
+
+    if prime:
+        print(num, end=" ")
+
+start = int(input("Enter starting number:"))
+end = int(input("Enter ending number:"))
+
+for num in range(start, end + 1):
+
+    if num <= 1:
+        continue 
+    prime = True 
+
+    for i in range(2,num):
+        if num % i == 0:
+            prime = False 
+            break 
+    if prime:
+        print(num, end = " ")
+
+# 6. Find the Factorial of a Number
+num = int(input("Enter a  number:"))
+
+fact = 1
+
+for i in range(1,num + 1):
+    fact = fact * i
+print("Factorial:",fact)
+
+
+num = int(input("Enter a number:"))
+fact = 1 
+
+for i in range(1,num + 1):
+    fact = fact * i 
+print("Factorial:",fact)
+
+num = int(input("Enter a number:"))
+
+fact = 1 
+
+for i in range(1,num + 1):
+    fact = fact * i 
+print("Factorial:",fact)
+
+num = int(input("Enter a number:"))
+
+fact = 1
+
+for i in range(1,num + 1):
+    fact = fact * i 
+print("Factorail:",fact)
+
+num = int(input("Enter a number:"))
+
+fact = 1 
+
+for i in range(1, num + 1):
+    fact = fact * i
+print("Factorail:",fact)
+
+# Generate Fibonacci Series 
+n = int(input("Enter Number of terms:"))
+
+a = 0 
+b = 1
+
+for i in range(n):
+    print(a,end=" ")
+
+    c = a + b
+    a = b
+    b = c 
+
+num = int(input("Enter Number of terms:"))
+
+a = 0
+b = 1
+
+for i in range(num):
+    print(a,end=" ")
+
+    c = a + b 
+    a = b 
+    b = c
+
+n = int(input("Enter number of terms:"))
+
+a = 0
+b = 1 
+
+for i in range(n):
+    print(a,end=" ")
+
+    c = a + b 
+    a = b
+    b = c
+
+# 8. Find the Greatest Common Divisor (GCD)
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+while num2 != 0:
+    num1,num2 = num2,num1 % num2
+print("GCD:",num1)
+
+
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+while num2 != 0:
+    num1,num2 = num2,num1 % num2
+print("GCD:",num1)
+
+num1 = int(input("Enter fist number:"))
+num2 = int(input("Enter second number:"))
+
+while num2 != 0:
+    num1,num2 = num2,num1 % num2
+print("GCD:",num1)
+
+# 9. Find the Least Common Multiple (LCM)
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+if num1 > num2:
+    greater = num1
+else:
+    greater = num2
+while True:
+    if greater % num1 == 0 and greater % num2 == 0:
+        lcm = greater
+        break 
+    greater += 1
+print("LCM:",lcm)
+
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+if num1 > num2:
+    greater = num1
+else:
+    greater = num2
+while True:
+    if greater % num1 == 0 and greater % num2 == 0:
+        lcm = greater 
+        break 
+    greater += 1
+print("LCM:",lcm)
+
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+if num1 > num2:
+    greater = num1
+else:
+    greater = num2 
+while True:
+    if greater % num1 == 0 and greater % num2 == 0:
+        lcm = greater
+        break 
+    greater += 1
+print("LCM:",lcm)
+
+num1 = int(input("Enter first number:"))
+num2 = int(input("Enter second number:"))
+
+if num1 > num2:
+    greater = num1
+else:
+    greater = num2 
+while True:
+    if greater % num1 == 0 and greater % num2 == 0:
+        lcm = greater 
+        break 
+    greater += 1
+print("LCM:",lcm)
+
+# 10. Find the Sum of Digits
+num = int(input("Enter a number:"))
+
+total = 0
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit 
+    num = num // 10 
+print("Sum of digits:",total)
+
+num = int(input("Enter a number:"))
+
+total = 0 
+
+while num > 0:
+    digit = num % 10 
+    total = total + digit 
+    num = num // 10
+print("Sum of digits:",total)
+
+num = int(input("Enter a number:"))
+
+total = 0 
+while num > 0:
+    digit = num % 10
+    total = total + digit
+    num = num // 10
+print("Sum of digits:",total)
+
+# 11. Count the Number of Digits
+num = int(input("Enter a number:"))
+
+count = 0 
+
+while num > 0:
+    num = num // 10
+    count += 1
+print("Number of digits:",count)
+
+num = int(input("Enter a number:"))
+
+count = 0
+while num > 0:
+    num = num // 10
+    count += 1
+print("Number of digits:",count)
+
+num = int(input("Enter a number:"))
+
+count = 0 
+
+while num > 0:
+    num = num // 10 
+    count += 1
+    
+print("Number of digits:",count)
+
+# 12. Swap Two Numbers (Without Using a Third Variable)
+a = int(input("Enter first number:"))
+b = int(input("Enter second number:")) 
+
+a,b = b,a
+
+print("After Swapping:")
+print("a:",a)
+print("b",b)
+
+a = int(input("Enter First number:"))
+b = int(input("Enter second number:"))
+
+a,b = b,a
+print("After Swapping:")
+print("a:",a)
+print("b:",b)
+
+
+# 13. Reverse a String
+text = input("Enter a string:")
+
+reverse = text[::-1]
+
+print("Reversed String:",reverse)
+
+
+text = input("Enter a string")
+
+reverse = text[::-1]
+
+print("Reversed string:",reverse)
+
+
+text = input("Enter a string:")
+
+reverse = ""
+
+for char in text:
+    reverse = char + reverse
+print("Reversed String:",reverse)
+
+text = input("Enter a string:")
+reverse = ""
+for char in text:
+    reverse = char + reverse
+print("Reversed String:",reverse)
+
+text = input("Enter a string:")
+
+reverse = ""
+for char in text:
+    reverse = char + reverse
+print("reversed string:",reverse)
+
+
+text = input("ENter a string:")
+
+reverse = ""
+
+for char in text:
+    reverse = char + reverse
+print("Reversed string:",reverse)
+
+text = input("ENter a string:")
+
+reverse = ""
+
+for char in text:
+    reverse = char + reverse
+print("reversed string:",reverse)
+
+text  = input("Enter a string")
+
+reverse = text[::-1]
+
+print("reversed string:",reverse)
+
+# 14. Check Whether a String is Palindrome
+text = input("Enter a string:")
+
+reverse = ""
+
+for char in text:
+    reverse = char + reverse
+if text == reverse:
+    print("palindrome")
+else:
+    print("Not a Palindrome")
+
+# 14. Check Whether a String is Palindrome
+text = input("ENter a String:")
+
+reverse = ""
+
+for char in text:
+    reverse = char + reverse 
+if text == reverse:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
+
+# . Count the Number of Vowels 
+text = input("Enter a string:")
+
+count = 0
+
+for char in text:
+    if char in "aeiouAEIOU":
+        count += 1
+print("Number of vowels:",count)
+
+text = input("Enter a string:")
+
+count = 0 
+
+for char in text:
+    if char in "aeiouAEIOU":
+        count += 1
+print("Number of vowels:",count)
+
+# 16. Count the Number of Consonants
+text = input("Enter a string:")
+
+count = 0 
+
+for char in text:
+    if char.isalpha() and char  not in "aeiouAEIOU":
+        count += 1
+print("Number of consonants:",count)
+
+text = input("Enter a string:")
+
+count = 0 
+
+for char in text:
+    if char.isalpha() and char not in "aeiouAEIOU": 
+        count += 1
+print("No.of Consonants:",count)
+
+text = input("enter a string:")
+
+count = 0 
+
+for char in text:
+    if char.isalpha() and char not in "aeiouAEIOU":
+        count += 1
+print("No.Of consonants:",count)
+
+# Count the Number of Words in a String 
+text = input("Enter a string:")
+
+words = text.split()
+
+count = len(words)
+
+print("Number of words:",count)
+
+text = input("Enter a string:")
+
+words = text.split()
+
+count = len(words)
+
+print("Number of words:",count)
+
+text = input("Enter a string:")
+
+count = 0
+
+for i in range(len(text)):
+    if text[i] == " ":
+        count += 1
+print("No of words:",count)
+
+text = input("Enter a string:")
+
+count = 0 
+
+for i in range(len(text)):
+    if text[i] == " ":
+        count += 1
+print("No.of words:",count)
+
+text = input("Enter a string:")
+
+count = 0 
+
+for i in range(len(text)):
+    if text[i] == " ":
+        count += 1
+print("No.of words:",count)
+
+text = input("ENter a string:")
+
+count = 0 
+
+for i in range(len(text)):
+    if text[i] == " ":
+        count += 1
+print("No.of words:",count)
+
+text = input("Enter a string:")
+
+frequency = {}
+
+for char in text:
+    if char in frequency:
+        frequency[char] += 1
+    else:
+        frequency[char] = 1
+print(frequency)
+
+# 18. Count the Frequency of Each Character
+text = input("Enter a string:")
+
+frequency = {}
+
+for char in text:
+    if char in frequency:
+        frequency[char] += 1
+    else:
+        frequency[char] = 1
+print(frequency)
+
